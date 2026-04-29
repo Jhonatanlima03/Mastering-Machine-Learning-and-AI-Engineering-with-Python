@@ -133,7 +133,7 @@ Durante o desenvolvimento, foram realizados testes e melhorias nos prompts para 
 
 ## 🛠️ Como Acessar a IA
 
-Link: <a: https://notebooklm.google.com/notebook/cdae7206-9e06-4c85-952c-f59d00413322>
+Link: <a:o [https://ntebooklm.google.com/notebook/cdae7206-9e06-4c85-952c-f59d00413322](https://notebooklm.google.com/notebook/cdae7206-9e06-4c85-952c-f59d00413322)>
 
 
 ### Comece a interagir com a IA
