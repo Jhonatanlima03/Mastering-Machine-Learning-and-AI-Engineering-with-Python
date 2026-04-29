@@ -1,0 +1,46 @@
+Script:
+
+🎯 Objetivo:
+
+Criar um segundo cérebro de Machine Learning aplicado à análise de dados com Python
+
+📼 Fontes de Vídeo:
+
+🎥 Curso completo de Machine Learning com Python
+🔗 https://www.youtube.com/watch?v=KnxWoL9wk4c
+📌 Contribuição: compreensão prática dos algoritmos e aplicação com Python
+
+🎥 Introdução ao Machine Learning
+🔗 https://youtu.be/KnxWoL9wk4c?si=1NknkNrjLK4FjsED
+📌 Contribuição: entendimento dos conceitos fundamentais
+
+🎥 Machine Learning Explicado
+🔗 https://www.youtube.com/watch?v=0PrOA2JK6GQ
+📌 Explicação dos conceitos básicos de Machine Learning e seus principais tipos.
+
+🎥 Introdução ao Machine Learning com Python
+🔗 https://www.youtube.com/watch?v=0B5eIE_1vpU
+📌 Introdução prática ao uso de Machine Learning com Python.
+
+🎥 Introdução ao Machine Learning (Curso estruturado)
+🔗 https://www.youtube.com/watch?v=AQT1yLwHlnA
+📌 Apresentação estruturada dos conceitos fundamentais de Machine Learning, incluindo tipos de aprendizado e exemplos práticos.
+
+🎥 Machine Learning na prática com Python
+🔗 https://www.youtube.com/watch?v=MmSXHCxDwBs
+📌 Aplicação prática de Machine Learning com foco em algoritmos e uso de dados para treinamento de modelos.
+
+
+📄 Fontes de Texto:
+
+📄 Introdução ao Machine Learning – IBM
+🔗 https://www.ibm.com/br-pt/think/topics/machine-learning
+📌 Base conceitual de Machine Learning e suas aplicações no mundo real.
+
+📄 Machine Learning – GeeksforGeeks
+🔗 https://www.geeksforgeeks.org/machine-learning/machine-learning/
+📌 Explicação dos principais tipos de aprendizado e conceitos fundamentais.
+
+📄 Machine Learning Crash Course – Google
+🔗 https://developers.google.com/machine-learning/crash-course?hl=pt-br
+📌 Curso estruturado com conceitos, exemplos e exercícios práticos de Machine Learning.
